@@ -1,0 +1,49 @@
+# Dependencies
+node_modules/
+apps/host/node_modules/
+apps/zone-dashboard/node_modules/
+apps/zone-settings/node_modules/
+apps/maintenance-schedule/node_modules/
+packages/ui/node_modules/
+.pnpm-store/
+
+# Build outputs
+.next/
+apps/host/.next/
+apps/zone-dashboard/.next/
+apps/zone-settings/.next/
+apps/maintenance-schedule/.next/
+out/
+dist/
+build/
+*.tsbuildinfo
+
+# Environment files
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Debug logs
+npm-debug.log*
+pnpm-debug.log*
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Test coverage
+coverage/
+
+# Turbo
+.turbo/
+
+# Misc
+*.log

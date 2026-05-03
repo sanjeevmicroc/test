@@ -1,0 +1,31 @@
+{
+  "name": "multi-zones-nextjs",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently \"npm run dev:host\" \"npm run dev:zone-dashboard\" \"npm run dev:zone-settings\" \"npm run dev:maintenance-schedule\"",
+    "dev:host": "npm run dev --prefix=apps/host",
+    "dev:zone-dashboard": "npm run dev --prefix=apps/zone-dashboard",
+    "dev:zone-settings": "npm run dev --prefix=apps/zone-settings",
+    "dev:maintenance-schedule": "npm run dev --prefix=apps/maintenance-schedule",
+    "build": "npm run build --prefix=apps/host && npm run build --prefix=apps/zone-dashboard && npm run build --prefix=apps/zone-settings && npm run build --prefix=apps/maintenance-schedule",
+    "build:host": "npm run build --prefix=apps/host",
+    "build:zone-dashboard": "npm run build --prefix=apps/zone-dashboard",
+    "build:zone-settings": "npm run build --prefix=apps/zone-settings",
+    "build:maintenance-schedule": "npm run build --prefix=apps/maintenance-schedule",
+    "start": "npm run start --prefix=apps/host",
+    "start:zone-dashboard": "npm run start --prefix=apps/zone-dashboard",
+    "start:zone-settings": "npm run start --prefix=apps/zone-settings",
+    "start:maintenance-schedule": "npm run start --prefix=apps/maintenance-schedule",
+    "install:all": "npm install --prefix=apps/host && npm install --prefix=apps/zone-dashboard && npm install --prefix=apps/zone-settings && npm install --prefix=apps/maintenance-schedule && npm install --prefix=packages/ui",
+    "list:modules": "echo \"=== host ===\" && npm list --prefix=apps/host && echo \"=== zone-dashboard ===\" && npm list --prefix=apps/zone-dashboard && echo \"=== zone-settings ===\" && npm list --prefix=apps/zone-settings && echo \"=== maintenance-schedule ===\" && npm list --prefix=apps/maintenance-schedule"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  },
+  "dependencies": {
+    "@types/react-datepicker": "^6.2.0",
+    "mysql2": "^3.22.3",
+    "react-datepicker": "^9.1.0"
+  }
+}
